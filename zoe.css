@@ -1,0 +1,13 @@
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background-color: azure;
+    padding:20px;
+    box-shadow: 0 6px 10px cornsilk;
+    z-index:1000;
+}
+main{
+    padding-top: 150px;
+}
